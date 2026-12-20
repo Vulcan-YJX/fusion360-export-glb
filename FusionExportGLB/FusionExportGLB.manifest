@@ -1,0 +1,12 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "id": "cdca49cd-910d-4418-842c-dd37b8814b6f",
+  "author": "UltronDesign",
+  "description": {
+    "": "Export a read-only Fusion snapshot as machine.json and machine.glb."
+  },
+  "version": "1.0.0",
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
